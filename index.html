@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blank Report Card - A4 Size (Logo on Side)</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        .report-card {
+            width: 210mm;     /* A4 width */
+            min-height: 297mm; /* A4 height */
+            padding: 15mm 12mm;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 13pt;
+            box-sizing: border-box;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15pt;
+            gap: 20pt; /* Space between logo and text */
+        }
+        .header img {
+            width: 90pt;
+            height: auto;
+            flex-shrink: 0;
+        }
+        .header-text {
+            text-align: center;
+        }
+        .school-name {
+            font-size: 24pt;
+            font-weight: bold;
+            margin: 5pt 0;
+        }
+        .address {
+            font-size: 12pt;
+            margin: 5pt 0;
+        }
+        .motto {
+            font-style: italic;
+            font-size: 14pt;
+            margin: 10pt 0;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15pt;
+            padding-bottom: 8pt;
+            border-bottom: 1pt solid #000;
+        }
+        .info-left, .info-right {
+            width: 48%;
+        }
+        .info-row {
+            margin: 6pt 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15pt 0;
+        }
+        th, td {
+            border: 1pt solid #000;
+            padding: 6pt;
+            text-align: center;
+            font-size: 12pt;
+        }
+        th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+        .subject {
+            text-align: left;
+            padding-left: 10pt;
+        }
+        .grading-key {
+            font-size: 11pt;
+            margin: 10pt 0;
+        }
+        .summary {
+            margin: 15pt 0;
+            font-weight: bold;
+            font-size: 14pt;
+        }
+        .affective {
+            margin-top: 20pt;
+        }
+        .affective table {
+            font-size: 12pt;
+        }
+        .comment {
+            margin: 25pt 0;
+        }
+        .comment p {
+            margin: 8pt 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30pt;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 14pt;
+        }
+        @media print {
+            body {
+                background: white;
+                display: block;
+            }
+            .report-card {
+                width: 210mm;
+                min-height: 297mm;
+                padding: 15mm 12mm;
+                box-shadow: none;
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="report-card">
+        <div class="header">
+            <!-- Replace with your actual school logo URL if available -->
+            <img src="https://via.placeholder.com/90x110?text=School+Logo" alt="School Logo">
+            <div class="header-text">
+                <div class="school-name">JESHMIC REDEMPTION SCHOOLS</div>
+                <div class="address">Catholic Church Road, Maraban Rido, Kaduna<br>Tel: 08129302545, 08029005116</div>
+                <div class="motto">Redeeming the Child's Future</div>
+            </div>
+        </div>
+
+        <div class="student-info">
+            <div class="info-left">
+                <div class="info-row"><strong>Student's Name:</strong> _________________________________________</div>
+                <div class="info-row"><strong>Class:</strong> _________________________________________</div>
+                <div class="info-row"><strong>Term Ending:</strong> _________________________________________</div>
+            </div>
+            <div class="info-right">
+                <div class="info-row"><strong>Session:</strong> _________________________________________</div>
+                <div class="info-row"><strong>Next Term Begins:</strong> _________________________________________</div>
+                <div class="info-row"><strong>No. in Class:</strong> _________________________________________</div>
+            </div>
+        </div>
+
+        <h3 style="text-align:center; text-decoration:underline; margin:15pt 0 10pt;">ACADEMIC RECORDS</h3>
+        <h4 style="text-align:center; margin-bottom:15pt;">COGNITIVE DOMAIN</h4>
+
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">SUBJECT</th>
+                    <th colspan="5">CONTINUOUS ASSESSMENT</th>
+                    <th rowspan="2">TOTAL<br>(100)</th>
+                    <th rowspan="2">GRADE</th>
+                    <th rowspan="2">REMARKS</th>
+                    <th rowspan="2">TEACHER'S<br>INITIAL</th>
+                </tr>
+                <tr>
+                    <th>1st C.A<br>(10)</th>
+                    <th>2nd C.A<br>(10)</th>
+                    <th>3rd C.A<br>(20)</th>
+                    <th>Project<br>(10)</th>
+                    <th>Exam<br>(50)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="subject">English Language</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Mathematics</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Basic Technology</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Computer Studies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Civic Education</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Literature-in-English</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Creative Arts</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Christian Religious Studies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Basic Science</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Agricultural Science</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">French</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Home Economics</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Social Studies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Business Studies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">P.H.E.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td class="subject">Music</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+        </table>
+
+        <div class="grading-key">
+            A1 (75-100) EXCELLENT, B2 (70-74) VERY GOOD, B3 (65-69) GOOD, C4 (60-64) CREDIT, C5 (55-59) CREDIT, C6 (50-54) CREDIT
+        </div>
+
+        <div class="summary">
+            TOTAL SCORE: _____________ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AVERAGE SCORE: _____________ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; POSITION: _____________
+        </div>
+
+        <div class="affective">
+            <h4 style="text-align:center; margin:20pt 0 10pt;">AFFECTIVE & PSYCHOMOTOR DOMAINS RECORD</h4>
+            <table>
+                <thead>
+                    <tr><th>BEHAVIOUR AND ACTIVITIES</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Punctuality</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Attendance in Class</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Attendance in Assembly</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Carrying out Assignments</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Participation in School Activities</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Neatness</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Honesty</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Self Control</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Relationship with others</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Helping others</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Games/Sports</td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Handling of Tools, Lab & Workshop</td><td></td><td></td><td></td><td></td></tr>
+                </tbody>
+            </table>
+            <div style="font-size:11pt; margin-top:8pt;">KEY TO RATING: A=Excellent, B=Good, C=Fair, D=Poor</div>
+        </div>
+
+        <div class="comment">
+            <p><strong>Class Teacher's Comment:</strong><br>
+            ___________________________________________________________________________________________<br>
+            ___________________________________________________________________________________________</p>
+            
+            <p style="margin-top:15pt;"><strong>Date:</strong> _____________________ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <strong>Signature:</strong> _______________________________</p>
+            
+            <p style="margin-top:20pt;"><strong>Principal's Comment:</strong><br>
+            ___________________________________________________________________________________________<br>
+            ___________________________________________________________________________________________</p>
+            
+            <p style="margin-top:15pt;"><strong>Principal's Signature:</strong> _______________________________</p>
+        </div>
+
+        <div class="footer">
+            Redeeming the Child's Future
+        </div>
+    </div>
+</body>
+</html>
